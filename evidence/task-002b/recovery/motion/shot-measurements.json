@@ -1,0 +1,122 @@
+{
+  "01-rest": {
+    "pinReach": 4.266,
+    "extensionVsNominal": 0.016,
+    "ribbonLength": 4.301,
+    "strain": 0,
+    "widthMin": 0.27,
+    "maxTension": 39.1,
+    "cardYawDeg": 0,
+    "speed": 0.06
+  },
+  "02-extension-15pct-horizontal": {
+    "pinReach": 4.865,
+    "extensionVsNominal": 0.158,
+    "ribbonLength": 4.901,
+    "strain": 0.139,
+    "widthMin": 0.259,
+    "maxTension": 134.3,
+    "cardYawDeg": 83.9,
+    "speed": 0
+  },
+  "03-extension-30pct-diagonal": {
+    "pinReach": 5.462,
+    "extensionVsNominal": 0.3,
+    "ribbonLength": 5.499,
+    "strain": 0.278,
+    "widthMin": 0.241,
+    "maxTension": 259.4,
+    "cardYawDeg": 99.6,
+    "speed": 0
+  },
+  "04-maximum-extension-horizontal": {
+    "pinReach": 5.528,
+    "extensionVsNominal": 0.316,
+    "ribbonLength": 5.566,
+    "strain": 0.294,
+    "widthMin": 0.24,
+    "maxTension": 272.3,
+    "cardYawDeg": -162,
+    "speed": 0
+  },
+  "05-pull-diagonal-up-left": {
+    "pinReach": 5.408,
+    "extensionVsNominal": 0.288,
+    "ribbonLength": 5.448,
+    "strain": 0.266,
+    "widthMin": 0.242,
+    "maxTension": 246.1,
+    "cardYawDeg": 162,
+    "speed": 0
+  },
+  "06-pull-vertical-down": {
+    "pinReach": 5.467,
+    "extensionVsNominal": 0.302,
+    "ribbonLength": 5.506,
+    "strain": 0.28,
+    "widthMin": 0.241,
+    "maxTension": 260.8,
+    "cardYawDeg": -180,
+    "speed": 0
+  },
+  "07-before-release": {
+    "pinReach": 5.467,
+    "extensionVsNominal": 0.302,
+    "ribbonLength": 5.505,
+    "strain": 0.28,
+    "widthMin": 0.241,
+    "maxTension": 259.7,
+    "cardYawDeg": 17.6,
+    "speed": 0
+  },
+  "07-shortly-after-release": {
+    "pinReach": 4.158,
+    "extensionVsNominal": -0.01,
+    "ribbonLength": 4.233,
+    "strain": 0,
+    "widthMin": 0.27,
+    "maxTension": 37.3,
+    "cardYawDeg": 1.3,
+    "speed": 9.12
+  },
+  "08-recoil-overshoot": {
+    "pinReach": 4.035,
+    "extensionVsNominal": -0.039,
+    "ribbonLength": 4.073,
+    "strain": 0,
+    "widthMin": 0.27,
+    "maxTension": 12.7,
+    "cardYawDeg": -2,
+    "speed": 6.76
+  },
+  "09-settled": {
+    "pinReach": 4.266,
+    "extensionVsNominal": 0.016,
+    "ribbonLength": 4.301,
+    "strain": 0,
+    "widthMin": 0.27,
+    "maxTension": 39.1,
+    "cardYawDeg": 0,
+    "speed": 0.06
+  },
+  "10-back-face-stretched": {
+    "pinReach": 5.324,
+    "extensionVsNominal": 0.268,
+    "ribbonLength": 5.359,
+    "strain": 0.246,
+    "widthMin": 0.245,
+    "maxTension": 230.5,
+    "cardYawDeg": -178,
+    "speed": 0
+  },
+  "11-video-stretch": {
+    "pinReach": 5.475,
+    "extensionVsNominal": 0.303,
+    "ribbonLength": 5.511,
+    "strain": 0.281,
+    "widthMin": 0.241,
+    "maxTension": 261.8,
+    "cardYawDeg": -162,
+    "speed": 0
+  }
+}

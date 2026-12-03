@@ -1,0 +1,899 @@
+{
+  "variant": "firm",
+  "query": "preset=firm",
+  "nominalRopeLength": 4.2,
+  "rest": {
+    "pinReach": 4.2663,
+    "extensionRatio": 0.0158,
+    "renderedRibbonLength": 4.3012,
+    "cardPos": [
+      0,
+      -0.456,
+      0
+    ],
+    "pin": [
+      0,
+      1.434,
+      0
+    ],
+    "speed": 0.0619,
+    "localTwist": 0,
+    "torsionTwist": 0,
+    "endResidual": 0,
+    "widthMin": 0.27,
+    "widthMax": 0.27
+  },
+  "pullVertical": {
+    "pinReach": 4.7334,
+    "extensionRatio": 0.127,
+    "renderedRibbonLength": 4.7724,
+    "cardPos": [
+      0,
+      -0.003,
+      -0.438
+    ],
+    "pin": [
+      0,
+      1.096,
+      1.099
+    ],
+    "speed": 0,
+    "localTwist": 0,
+    "torsionTwist": 0,
+    "endResidual": 0,
+    "widthMin": 0.2435,
+    "widthMax": 0.27
+  },
+  "pullDiagonal": {
+    "pinReach": 4.7334,
+    "extensionRatio": 0.127,
+    "renderedRibbonLength": 4.7728,
+    "cardPos": [
+      3.041,
+      0.445,
+      0.449
+    ],
+    "pin": [
+      2.651,
+      1.851,
+      -0.752
+    ],
+    "speed": 0.0002,
+    "localTwist": 0.0584,
+    "torsionTwist": -3.739,
+    "endResidual": 0,
+    "widthMin": 0.2434,
+    "widthMax": 0.27
+  },
+  "pullHorizontalMax": {
+    "pinReach": 4.7332,
+    "extensionRatio": 0.127,
+    "renderedRibbonLength": 4.7715,
+    "cardPos": [
+      3.47,
+      0.6,
+      -0.002
+    ],
+    "pin": [
+      3.478,
+      2.49,
+      -0.005
+    ],
+    "speed": 0.0003,
+    "localTwist": 0.1524,
+    "torsionTwist": -9.757,
+    "endResidual": 0,
+    "widthMin": 0.2435,
+    "widthMax": 0.27
+  },
+  "afterRelease": {
+    "pinReach": 4.2323,
+    "extensionRatio": 0.0077,
+    "renderedRibbonLength": 4.2041,
+    "cardPos": [
+      3.302,
+      0.676,
+      0.002
+    ],
+    "pin": [
+      2.75,
+      2.483,
+      -0.038
+    ],
+    "speed": 2.957,
+    "localTwist": 0.1475,
+    "torsionTwist": -9.539,
+    "endResidual": 0,
+    "widthMin": 0.27,
+    "widthMax": 0.27
+  },
+  "release": {
+    "peakSpeed": 6.515,
+    "minReachAfterRelease": 4.086,
+    "overshootBelowRest": 0.181,
+    "reachCrossingsOfRest": 7,
+    "settleFrames": 440,
+    "settleSeconds": 7.33
+  },
+  "timeSeriesEveryFrame": [
+    {
+      "f": 1,
+      "reach": 4.6907,
+      "speed": 1.4268
+    },
+    {
+      "f": 15,
+      "reach": 4.2543,
+      "speed": 4.8235
+    },
+    {
+      "f": 23,
+      "reach": 4.1713,
+      "speed": 6.4668
+    },
+    {
+      "f": 34,
+      "reach": 4.2759,
+      "speed": 5.7479
+    },
+    {
+      "f": 43,
+      "reach": 4.2644,
+      "speed": 5.3668
+    },
+    {
+      "f": 53,
+      "reach": 4.2449,
+      "speed": 3.8562
+    },
+    {
+      "f": 61,
+      "reach": 4.2939,
+      "speed": 2.5415
+    },
+    {
+      "f": 70,
+      "reach": 4.2329,
+      "speed": 0.9934
+    },
+    {
+      "f": 79,
+      "reach": 4.259,
+      "speed": 0.4398
+    },
+    {
+      "f": 90,
+      "reach": 4.2535,
+      "speed": 1.5927
+    },
+    {
+      "f": 99,
+      "reach": 4.2697,
+      "speed": 2.2404
+    },
+    {
+      "f": 107,
+      "reach": 4.2489,
+      "speed": 2.2484
+    },
+    {
+      "f": 117,
+      "reach": 4.2801,
+      "speed": 2.198
+    },
+    {
+      "f": 126,
+      "reach": 4.2591,
+      "speed": 1.5779
+    },
+    {
+      "f": 136,
+      "reach": 4.2667,
+      "speed": 1.0982
+    },
+    {
+      "f": 144,
+      "reach": 4.269,
+      "speed": 0.422
+    },
+    {
+      "f": 154,
+      "reach": 4.2592,
+      "speed": 0.133
+    },
+    {
+      "f": 163,
+      "reach": 4.2686,
+      "speed": 0.568
+    },
+    {
+      "f": 173,
+      "reach": 4.2638,
+      "speed": 0.822
+    },
+    {
+      "f": 182,
+      "reach": 4.2664,
+      "speed": 0.9118
+    },
+    {
+      "f": 191,
+      "reach": 4.2673,
+      "speed": 0.866
+    },
+    {
+      "f": 199,
+      "reach": 4.2651,
+      "speed": 0.6748
+    },
+    {
+      "f": 209,
+      "reach": 4.2667,
+      "speed": 0.4885
+    },
+    {
+      "f": 218,
+      "reach": 4.2664,
+      "speed": 0.2102
+    },
+    {
+      "f": 228,
+      "reach": 4.2654,
+      "speed": 0.0661
+    },
+    {
+      "f": 236,
+      "reach": 4.2663,
+      "speed": 0.2018
+    },
+    {
+      "f": 243,
+      "reach": 4.2666,
+      "speed": 0.2881
+    },
+    {
+      "f": 253,
+      "reach": 4.2659,
+      "speed": 0.3478
+    },
+    {
+      "f": 262,
+      "reach": 4.2664,
+      "speed": 0.3609
+    },
+    {
+      "f": 271,
+      "reach": 4.2664,
+      "speed": 0.2987
+    },
+    {
+      "f": 280,
+      "reach": 4.266,
+      "speed": 0.2431
+    },
+    {
+      "f": 289,
+      "reach": 4.2663,
+      "speed": 0.1422
+    },
+    {
+      "f": 299,
+      "reach": 4.2662,
+      "speed": 0.0713
+    },
+    {
+      "f": 307,
+      "reach": 4.2661,
+      "speed": 0.0743
+    },
+    {
+      "f": 316,
+      "reach": 4.2663,
+      "speed": 0.1155
+    },
+    {
+      "f": 326,
+      "reach": 4.2663,
+      "speed": 0.1448
+    },
+    {
+      "f": 334,
+      "reach": 4.2662,
+      "speed": 0.1537
+    },
+    {
+      "f": 343,
+      "reach": 4.2663,
+      "speed": 0.1387
+    },
+    {
+      "f": 351,
+      "reach": 4.2663,
+      "speed": 0.123
+    },
+    {
+      "f": 359,
+      "reach": 4.2662,
+      "speed": 0.0951
+    },
+    {
+      "f": 367,
+      "reach": 4.2662,
+      "speed": 0.0747
+    },
+    {
+      "f": 376,
+      "reach": 4.2663,
+      "speed": 0.0622
+    },
+    {
+      "f": 383,
+      "reach": 4.2662,
+      "speed": 0.0647
+    },
+    {
+      "f": 391,
+      "reach": 4.2662,
+      "speed": 0.072
+    },
+    {
+      "f": 399,
+      "reach": 4.2663,
+      "speed": 0.0798
+    },
+    {
+      "f": 408,
+      "reach": 4.2662,
+      "speed": 0.0823
+    },
+    {
+      "f": 417,
+      "reach": 4.2662,
+      "speed": 0.0801
+    },
+    {
+      "f": 425,
+      "reach": 4.2662,
+      "speed": 0.0759
+    },
+    {
+      "f": 433,
+      "reach": 4.2662,
+      "speed": 0.069
+    },
+    {
+      "f": 443,
+      "reach": 4.2662,
+      "speed": 0.0641
+    },
+    {
+      "f": 453,
+      "reach": 4.2662,
+      "speed": 0.0622
+    },
+    {
+      "f": 462,
+      "reach": 4.2662,
+      "speed": 0.0629
+    },
+    {
+      "f": 469,
+      "reach": 4.2662,
+      "speed": 0.0642
+    },
+    {
+      "f": 478,
+      "reach": 4.2662,
+      "speed": 0.0656
+    },
+    {
+      "f": 488,
+      "reach": 4.2662,
+      "speed": 0.0655
+    },
+    {
+      "f": 497,
+      "reach": 4.2662,
+      "speed": 0.0648
+    },
+    {
+      "f": 507,
+      "reach": 4.2662,
+      "speed": 0.0634
+    },
+    {
+      "f": 515,
+      "reach": 4.2662,
+      "speed": 0.0626
+    },
+    {
+      "f": 525,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 533,
+      "reach": 4.2662,
+      "speed": 0.0622
+    },
+    {
+      "f": 542,
+      "reach": 4.2662,
+      "speed": 0.0624
+    },
+    {
+      "f": 551,
+      "reach": 4.2662,
+      "speed": 0.0626
+    },
+    {
+      "f": 558,
+      "reach": 4.2662,
+      "speed": 0.0627
+    },
+    {
+      "f": 566,
+      "reach": 4.2662,
+      "speed": 0.0627
+    },
+    {
+      "f": 575,
+      "reach": 4.2662,
+      "speed": 0.0625
+    },
+    {
+      "f": 583,
+      "reach": 4.2662,
+      "speed": 0.0623
+    },
+    {
+      "f": 592,
+      "reach": 4.2662,
+      "speed": 0.0622
+    },
+    {
+      "f": 601,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 611,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 620,
+      "reach": 4.2662,
+      "speed": 0.0622
+    },
+    {
+      "f": 627,
+      "reach": 4.2662,
+      "speed": 0.0622
+    },
+    {
+      "f": 637,
+      "reach": 4.2662,
+      "speed": 0.0622
+    },
+    {
+      "f": 647,
+      "reach": 4.2662,
+      "speed": 0.0622
+    },
+    {
+      "f": 657,
+      "reach": 4.2662,
+      "speed": 0.0622
+    },
+    {
+      "f": 665,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 674,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 682,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 690,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 699,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 709,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 718,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 728,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 738,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 748,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 756,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 766,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 776,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 785,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 794,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 804,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 813,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 823,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 832,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 839,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 848,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 857,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 865,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 872,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 882,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 891,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 900,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 909,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 918,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 926,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 936,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 942,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 951,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 961,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 970,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 980,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 989,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 998,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1008,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1017,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1027,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1037,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1047,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1057,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1066,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1075,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1083,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1092,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1101,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1111,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1121,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1130,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1138,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1146,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1155,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1164,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1173,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1183,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1191,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1200,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1209,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1218,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1226,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1233,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1241,
+      "reach": 4.2662,
+      "speed": 0.0621
+    },
+    {
+      "f": 1250,
+      "reach": 4.2662,
+      "speed": 0.0621
+    }
+  ],
+  "settled": {
+    "pinReach": 4.2662,
+    "extensionRatio": 0.0158,
+    "renderedRibbonLength": 4.3012,
+    "cardPos": [
+      0,
+      -0.456,
+      0
+    ],
+    "pin": [
+      0,
+      1.434,
+      0
+    ],
+    "speed": 0.0621,
+    "localTwist": 0.0491,
+    "torsionTwist": -3.142,
+    "endResidual": 0,
+    "widthMin": 0.27,
+    "widthMax": 0.27
+  },
+  "worstLocalTwist": 0.1524,
+  "allFinite": true,
+  "maxCardSpeedObserved": 6.515,
+  "physicsMs": {
+    "mean": 0.05895728342263307,
+    "max": 11,
+    "steps": 11627
+  },
+  "ribbonUpdateMs": 0.4000000022351742,
+  "elastic": {
+    "enabled": true,
+    "steps": 11631,
+    "finite": true,
+    "maxTension": 196.76908963635645,
+    "maxImpulse": 0.8198712495777675,
+    "maxSegmentStretchRatio": 1.223975857635529,
+    "maxChainLength": 4.744652661641649,
+    "maxPinReach": 4.735529551691654,
+    "chainLength": 4.266236543655399,
+    "pinReach": 4.266236734390262,
+    "tension": [
+      39.10684322360577,
+      37.114743257953535,
+      35.11735590404838,
+      33.12353517958984,
+      31.128472912010793,
+      29.13362681175157
+    ],
+    "segmentLengths": [
+      0.7107234001159671,
+      0.7110967636108403,
+      0.7110986709594731,
+      0.711102485656739,
+      0.7111058235168464,
+      0.7111093997955329
+    ],
+    "stepMsMean": 0.034992556996371445,
+    "config": {
+      "preset": "firm",
+      "maxExtension": 0.15,
+      "totalStiffness": 85,
+      "totalDamping": 4.5,
+      "progressive": 1.5,
+      "segmentStiffness": 395.1688998146167,
+      "stiffnessLimitedByStability": true,
+      "maxTension": 450,
+      "widthContraction": 0.12,
+      "materialTexture": true,
+      "timestep": 0.004166666666666667,
+      "segmentRest": 0.7111833333333334,
+      "restReach": 4.2671,
+      "unstretchedLength": 3.965074870632235,
+      "naturalSegment0": 0.6557039940201487,
+      "naturalSegmentLast": 0.666153651958133,
+      "segmentHardMax": 0.805,
+      "hardReach": 4.83
+    }
+  }
+}

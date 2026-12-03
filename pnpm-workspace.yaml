@@ -1,0 +1,3 @@
+minimumReleaseAgeExclude:
+  - vite@8.4.1
+strictPeerDependencies: true

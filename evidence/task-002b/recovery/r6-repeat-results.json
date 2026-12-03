@@ -1,0 +1,351 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\cs_in\\projects\\portfolio\\playwright.config.ts",
+    "rootDir": "C:/Users/cs_in/projects/portfolio/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/cs_in/AppData/Local/Temp/claude/789d0a11c74a67c8/3095d1ca-5f1d-4d0d-a83c-bed346b06b54/scratchpad/pw-out-e",
+        "repeatEach": 6,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/cs_in/projects/portfolio/tests",
+        "testIgnore": [
+          "/prod\\.spec\\.ts/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "evidence/task-002b/recovery/r6-repeat-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.2",
+    "workers": 1,
+    "webServer": {
+      "command": "pnpm dev --port 5173 --strictPort",
+      "url": "http://127.0.0.1:5173",
+      "reuseExistingServer": true,
+      "timeout": 60000
+    }
+  },
+  "suites": [
+    {
+      "title": "badge.spec.ts",
+      "file": "badge.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "R6 physics torsion and rendered ribbon measure the same twist, even in strongly bent held poses",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [
+                {
+                  "type": "worst-physics-vs-render-twist-rad",
+                  "description": "0.003"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 27611,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:08:40.201Z",
+                  "annotations": [
+                    {
+                      "type": "worst-physics-vs-render-twist-rad",
+                      "description": "0.003"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-1e9c45ac761ddf8b9cae",
+          "file": "badge.spec.ts",
+          "line": 242,
+          "column": 1
+        },
+        {
+          "title": "R6 physics torsion and rendered ribbon measure the same twist, even in strongly bent held poses",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [
+                {
+                  "type": "worst-physics-vs-render-twist-rad",
+                  "description": "0.007"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 27974,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:09:11.425Z",
+                  "annotations": [
+                    {
+                      "type": "worst-physics-vs-render-twist-rad",
+                      "description": "0.007"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-7d431daf64257285726e",
+          "file": "badge.spec.ts",
+          "line": 242,
+          "column": 1
+        },
+        {
+          "title": "R6 physics torsion and rendered ribbon measure the same twist, even in strongly bent held poses",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [
+                {
+                  "type": "worst-physics-vs-render-twist-rad",
+                  "description": "0.005"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 27814,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:09:43.169Z",
+                  "annotations": [
+                    {
+                      "type": "worst-physics-vs-render-twist-rad",
+                      "description": "0.005"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-3349c19236a5cad43731",
+          "file": "badge.spec.ts",
+          "line": 242,
+          "column": 1
+        },
+        {
+          "title": "R6 physics torsion and rendered ribbon measure the same twist, even in strongly bent held poses",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [
+                {
+                  "type": "worst-physics-vs-render-twist-rad",
+                  "description": "0.002"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 27173,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:10:14.569Z",
+                  "annotations": [
+                    {
+                      "type": "worst-physics-vs-render-twist-rad",
+                      "description": "0.002"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-d4f65664218c5100edf5",
+          "file": "badge.spec.ts",
+          "line": 242,
+          "column": 1
+        },
+        {
+          "title": "R6 physics torsion and rendered ribbon measure the same twist, even in strongly bent held poses",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [
+                {
+                  "type": "worst-physics-vs-render-twist-rad",
+                  "description": "0.004"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 28249,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:10:45.456Z",
+                  "annotations": [
+                    {
+                      "type": "worst-physics-vs-render-twist-rad",
+                      "description": "0.004"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-3690521a1159055d0ebf",
+          "file": "badge.spec.ts",
+          "line": 242,
+          "column": 1
+        },
+        {
+          "title": "R6 physics torsion and rendered ribbon measure the same twist, even in strongly bent held poses",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [
+                {
+                  "type": "worst-physics-vs-render-twist-rad",
+                  "description": "0.002"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 27778,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:11:17.314Z",
+                  "annotations": [
+                    {
+                      "type": "worst-physics-vs-render-twist-rad",
+                      "description": "0.002"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-23d4fb32d97a77504fff",
+          "file": "badge.spec.ts",
+          "line": 242,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T09:08:34.594Z",
+    "duration": 191911.503,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

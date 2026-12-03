@@ -1,0 +1,123 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\cs_in\\projects\\portfolio\\playwright.config.ts",
+    "rootDir": "C:/Users/cs_in/projects/portfolio/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/cs_in/projects/portfolio/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/cs_in/projects/portfolio/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "evidence/task-002/playwright-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.2",
+    "workers": 1,
+    "webServer": {
+      "command": "pnpm dev --port 5173 --strictPort",
+      "url": "http://127.0.0.1:5173",
+      "reuseExistingServer": true,
+      "timeout": 60000
+    }
+  },
+  "suites": [
+    {
+      "title": "capture.spec.ts",
+      "file": "capture.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "capture scenarios",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 45103,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "{\n \"renderer\": \"ANGLE (AMD, AMD Radeon(TM) Vega 8 Graphics (0x000015DD) Direct3D11 vs_5_0 ps_5_0, D3D11)\",\n \"ua\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0\",\n \"fps\": 60.06600660066007,\n \"01-rest\": {\n  \"twist\": -1.4428273532729591e-9,\n  \"yaw\": 1.4657941374896127e-10,\n  \"card\": [\n   0.00014939605898689479,\n   -0.45708853006362915,\n   -0.000009801525266084354\n  ],\n  \"speed\": 0.0006325538111979424\n },\n \"02-drag-horizontal-held\": {\n  \"twist\": -1.9388107610590166,\n  \"yaw\": 1.9511585783344374,\n  \"card\": [\n   2.0351953506469727,\n   0.16008351743221283,\n   -0.000013760363799519837\n  ],\n  \"speed\": 0.002131050905061321\n },\n \"03-after-horizontal-release-settled\": {\n  \"twist\": 0.000002316465371628766,\n  \"yaw\": 0.0000030227820493985465,\n  \"card\": [\n   -0.11149846017360687,\n   -0.4559786319732666,\n   -0.0030149531085044146\n  ],\n  \"speed\": 0.1695812593524764\n },\n \"04-drag-diagonal-large-held\": {\n  \"twist\": -3.15783571562381,\n  \"yaw\": -2.901427154599182,\n  \"card\": [\n   3.218287229537964,\n   1.5324223041534424,\n   -0.14065693318843842\n  ],\n  \"speed\": 0.010338035797811819\n },\n \"05-after-diagonal-release-settled\": {\n  \"twist\": -3.141547089266694,\n  \"yaw\": -3.141461176790108,\n  \"card\": [\n   -0.19919079542160034,\n   -0.45342764258384705,\n   0.0093535752967\n  ],\n  \"speed\": 0.2807451421269414\n },\n \"06-after-multi-sweep-settled\": {\n  \"twist\": -3.141589704708109,\n  \"yaw\": -3.141592338980121,\n  \"card\": [\n   0.03409179672598839,\n   -0.45699939131736755,\n   0.000376332551240921\n  ],\n  \"speed\": 0.12674526752764848\n },\n \"07-after-multi-sweep-much-later\": {\n  \"twist\": -3.141592653589936,\n  \"yaw\": -3.1415926535897167,\n  \"card\": [\n   0.000009575333933753427,\n   -0.45708853006362915,\n   1.3757207284470496e-7\n  ],\n  \"speed\": 0.00007483525594575359\n }\n}\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T07:00:38.104Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a0260cabe6bbf638b217-948c4618eeb832311294",
+          "file": "capture.spec.ts",
+          "line": 16,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T07:00:35.283Z",
+    "duration": 48941.647,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

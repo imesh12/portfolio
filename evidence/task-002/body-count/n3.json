@@ -1,0 +1,14 @@
+{
+  "bodies": 3,
+  "link": 1.4000000000000001,
+  "settleFrames": 461,
+  "maxLinkStretchRatio": 1.0068,
+  "maxLocalTwistRad": 0.056,
+  "maxAbsTwistRad": 3.581,
+  "ribbonUpdateMsMean": 0.3388,
+  "physicsMs": {
+    "mean": 0.09427125336923228,
+    "max": 11.600000001490116,
+    "steps": 651
+  }
+}

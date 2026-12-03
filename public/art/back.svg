@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1404" viewBox="0 0 640 936" aria-label="Reverse of original prototype badge">
+<rect width="640" height="936" rx="30" fill="#292c27"/><rect x="26" y="85" width="588" height="5" fill="#f2672b"/>
+<g fill="#eeedde" font-family="Consolas, 'Courier New', monospace" font-weight="bold" font-size="17" letter-spacing="2"><text x="39" y="56">REVERSE</text><text x="599" y="56" text-anchor="end">ID—001</text></g>
+<g font-family="Arial, sans-serif" fill="#efeee0" font-size="86" font-weight="900" letter-spacing="-5"><text x="32" y="202">FIELD</text><text x="32" y="282">ACCESS</text></g>
+<rect x="36" y="329" width="568" height="309" rx="3" stroke="#85877b" fill="none"/>
+<g stroke="#6e7166" stroke-width="2" fill="none"><path d="M63 476h510m-510 72h510M156 358v251m164-251v251m163-251v251" stroke-dasharray="2 8"/><path d="M105 406h94l82 77h80l82 76h91M106 559h91l79-76m42 0 81-78h133" stroke="#e9e8dc" stroke-width="4"/></g>
+<g fill="#f2672b" stroke="#252923" stroke-width="4"><circle cx="105" cy="406" r="12"/><circle cx="105" cy="559" r="12"/><circle cx="320" cy="483" r="23"/><circle cx="534" cy="405" r="12"/><circle cx="534" cy="559" r="12"/></g>
+<g fill="#e9e8dc" font-family="Consolas, 'Courier New', monospace" font-size="16" letter-spacing="2"><text x="55" y="361">LINK / 04</text><text x="583" y="616" text-anchor="end">NODE DIAGRAM</text><text x="36" y="709">ISSUE</text><text x="36" y="770">CLASS</text></g>
+<g fill="#eeedde" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="end"><text x="604" y="712">PROTOTYPE</text><text x="604" y="773">ENGINEERING</text></g><path d="M36 730h568M36 792h568" stroke="#696b60"/>
+<rect x="0" y="828" width="640" height="108" fill="#f2672b"/><text x="34" y="900" font-family="Arial, sans-serif" font-size="57" font-weight="900" fill="#171a17">CE—0001</text>
+</svg>

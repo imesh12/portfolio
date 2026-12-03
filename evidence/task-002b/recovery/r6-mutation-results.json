@@ -1,0 +1,151 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\cs_in\\projects\\portfolio\\playwright.config.ts",
+    "rootDir": "C:/Users/cs_in/projects/portfolio/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/cs_in/AppData/Local/Temp/claude/789d0a11c74a67c8/3095d1ca-5f1d-4d0d-a83c-bed346b06b54/scratchpad/pw-out-e",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/cs_in/projects/portfolio/tests",
+        "testIgnore": [
+          "/prod\\.spec\\.ts/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "evidence/task-002b/recovery/r6-mutation-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.2",
+    "workers": 1,
+    "webServer": {
+      "command": "pnpm dev --port 5173 --strictPort",
+      "url": "http://127.0.0.1:5173",
+      "reuseExistingServer": true,
+      "timeout": 60000
+    }
+  },
+  "suites": [
+    {
+      "title": "badge.spec.ts",
+      "file": "badge.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "R6 physics torsion and rendered ribbon measure the same twist, even in strongly bent held poses",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 7385,
+                  "error": {
+                    "message": "Error: held 900,0\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m0.1\u001b[39m\nReceived:   \u001b[31m0.12864270583410953\u001b[39m",
+                    "stack": "Error: held 900,0\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m0.1\u001b[39m\nReceived:   \u001b[31m0.12864270583410953\u001b[39m\n    at C:\\Users\\cs_in\\projects\\portfolio\\tests\\badge.spec.ts:254:64",
+                    "location": {
+                      "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\badge.spec.ts",
+                      "column": 64,
+                      "line": 254
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 252 |\u001b[39m     \u001b[36mconst\u001b[39m t \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m ({ render\u001b[33m:\u001b[39m window\u001b[33m.\u001b[39m__ribbon\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mtwist\u001b[33m,\u001b[39m physics\u001b[33m:\u001b[39m window\u001b[33m.\u001b[39m__badge\u001b[33m!\u001b[39m()\u001b[33m.\u001b[39mtorsion\u001b[33m.\u001b[39mtwist }))\n \u001b[90m 253 |\u001b[39m     worst \u001b[33m=\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mmax(worst\u001b[33m,\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mabs(t\u001b[33m.\u001b[39mrender \u001b[33m-\u001b[39m t\u001b[33m.\u001b[39mphysics))\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 254 |\u001b[39m     expect(\u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mabs(t\u001b[33m.\u001b[39mrender \u001b[33m-\u001b[39m t\u001b[33m.\u001b[39mphysics)\u001b[33m,\u001b[39m \u001b[32m`held ${dx},${dy}`\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThan(\u001b[35m0.1\u001b[39m)\n \u001b[90m     |\u001b[39m                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 255 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m frames(page\u001b[33m,\u001b[39m \u001b[35m300\u001b[39m)\n \u001b[90m 256 |\u001b[39m   }\n \u001b[90m 257 |\u001b[39m   test\u001b[33m.\u001b[39minfo()\u001b[33m.\u001b[39mannotations\u001b[33m.\u001b[39mpush({ type\u001b[33m:\u001b[39m \u001b[32m'worst-physics-vs-render-twist-rad'\u001b[39m\u001b[33m,\u001b[39m description\u001b[33m:\u001b[39m worst\u001b[33m.\u001b[39mtoFixed(\u001b[35m3\u001b[39m) })\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\badge.spec.ts",
+                        "column": 64,
+                        "line": 254
+                      },
+                      "message": "Error: held 900,0\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m0.1\u001b[39m\nReceived:   \u001b[31m0.12864270583410953\u001b[39m\n\n  252 |     const t = await page.evaluate(() => ({ render: window.__ribbon!.twist, physics: window.__badge!().torsion.twist }))\n  253 |     worst = Math.max(worst, Math.abs(t.render - t.physics))\n> 254 |     expect(Math.abs(t.render - t.physics), `held ${dx},${dy}`).toBeLessThan(0.1)\n      |                                                                ^\n  255 |     await page.mouse.up(); await frames(page, 300)\n  256 |   }\n  257 |   test.info().annotations.push({ type: 'worst-physics-vs-render-twist-rad', description: worst.toFixed(3) })\n    at C:\\Users\\cs_in\\projects\\portfolio\\tests\\badge.spec.ts:254:64"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:11:56.056Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\cs_in\\AppData\\Local\\Temp\\claude\\789d0a11c74a67c8\\3095d1ca-5f1d-4d0d-a83c-bed346b06b54\\scratchpad\\pw-out-e\\badge-R6-physics-torsion-a-551e6-in-strongly-bent-held-poses\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\badge.spec.ts",
+                    "column": 64,
+                    "line": 254
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "556dc9409904593b1296-1e9c45ac761ddf8b9cae",
+          "file": "badge.spec.ts",
+          "line": 242,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T09:11:51.310Z",
+    "duration": 13390.845000000001,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

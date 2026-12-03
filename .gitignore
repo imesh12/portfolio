@@ -1,0 +1,48 @@
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Test output
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+.npmrc
+
+# Local AI agent configuration
+.claude/
+.codex/
+
+# Local editor configuration
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Large generated evidence
+evidence/**/*.webm
+evidence/**/*.mp4
+evidence/**/*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini

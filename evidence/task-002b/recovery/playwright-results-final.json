@@ -1,0 +1,3047 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\cs_in\\projects\\portfolio\\playwright.config.ts",
+    "rootDir": "C:/Users/cs_in/projects/portfolio/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/cs_in/AppData/Local/Temp/claude/789d0a11c74a67c8/3095d1ca-5f1d-4d0d-a83c-bed346b06b54/scratchpad/pw-out-f",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/cs_in/projects/portfolio/tests",
+        "testIgnore": [
+          "/prod\\.spec\\.ts/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "evidence/task-002b/recovery/playwright-results-final.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.2",
+    "workers": 1,
+    "webServer": {
+      "command": "pnpm dev --port 5173 --strictPort",
+      "url": "http://127.0.0.1:5173",
+      "reuseExistingServer": true,
+      "timeout": 60000
+    }
+  },
+  "suites": [
+    {
+      "title": "badge.spec.ts",
+      "file": "badge.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "1 initial settling",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6670,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:12:47.556Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-c54068d42fb0e73ff69e",
+          "file": "badge.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "2-3 horizontal and vertical drag, release returns to dynamic",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5758,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:12:54.702Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-d71535407443f25d26dc",
+          "file": "badge.spec.ts",
+          "line": 54,
+          "column": 1
+        },
+        {
+          "title": "4 fast drag and release swings, stays finite",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4165,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:13:00.512Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-18b48471ae67fb8048e2",
+          "file": "badge.spec.ts",
+          "line": 75,
+          "column": 1
+        },
+        {
+          "title": "5 repeated interaction and 14 sustained stability",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6910,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:13:04.742Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-56b1d823f8345849ab90",
+          "file": "badge.spec.ts",
+          "line": 83,
+          "column": 1
+        },
+        {
+          "title": "6-8 card rotation, back face and strap twist",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11559,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:13:11.717Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-093be95b0b8bda3aab2f",
+          "file": "badge.spec.ts",
+          "line": 98,
+          "column": 1
+        },
+        {
+          "title": "9 reset restores the initial pose and clears twist history",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10163,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:13:23.330Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-8eab61fdc5ef5e4df125",
+          "file": "badge.spec.ts",
+          "line": 122,
+          "column": 1
+        },
+        {
+          "title": "10 resize keeps the badge rendering and targetable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2404,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:13:33.549Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-57276024e8e687ae6d00",
+          "file": "badge.spec.ts",
+          "line": 134,
+          "column": 1
+        },
+        {
+          "title": "12 pointer cancellation, lost capture and blur never leave it stuck",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3223,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:13:36.004Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-87f705b078c0f382f404",
+          "file": "badge.spec.ts",
+          "line": 144,
+          "column": 1
+        },
+        {
+          "title": "physics debug toggle (frame overlay) and static fallback with reduced motion",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3307,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:13:39.274Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-f60c49b3604a96f37697",
+          "file": "badge.spec.ts",
+          "line": 156,
+          "column": 1
+        },
+        {
+          "title": "R1 no artificial twist at rest",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4170,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:13:42.637Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-807e6a9b081703448843",
+          "file": "badge.spec.ts",
+          "line": 167,
+          "column": 1
+        },
+        {
+          "title": "R2 strap twist stays bounded after aggressive sweeps (baseline: -23.4 rad / 3.7 turns, never unwinding)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 13367,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:13:46.860Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-145e585e09a92bfa0d1f",
+          "file": "badge.spec.ts",
+          "line": 175,
+          "column": 1
+        },
+        {
+          "title": "R3 ribbon geometry stays finite, constant width, and aligned to the card during sustained interaction",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11768,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:14:00.273Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-3e24a9e8433ff280fbe0",
+          "file": "badge.spec.ts",
+          "line": 187,
+          "column": 1
+        },
+        {
+          "title": "R4 large horizontal and diagonal drags stay within the rope reach and recover",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [
+                {
+                  "type": "drag 900,0",
+                  "description": "card dx=3.94 dy=0.66 reach=1.300L"
+                },
+                {
+                  "type": "drag -900,0",
+                  "description": "card dx=-2.82 dy=2.77 reach=1.320L"
+                },
+                {
+                  "type": "drag 800,-260",
+                  "description": "card dx=4.54 dy=1.55 reach=1.169L"
+                },
+                {
+                  "type": "drag -800,260",
+                  "description": "card dx=-2.13 dy=1.44 reach=1.322L"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 17897,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:14:12.084Z",
+                  "annotations": [
+                    {
+                      "type": "drag 900,0",
+                      "description": "card dx=3.94 dy=0.66 reach=1.300L"
+                    },
+                    {
+                      "type": "drag -900,0",
+                      "description": "card dx=-2.82 dy=2.77 reach=1.320L"
+                    },
+                    {
+                      "type": "drag 800,-260",
+                      "description": "card dx=4.54 dy=1.55 reach=1.169L"
+                    },
+                    {
+                      "type": "drag -800,260",
+                      "description": "card dx=-2.13 dy=1.44 reach=1.322L"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-8b4e53e6e33c8e9dde2e",
+          "file": "badge.spec.ts",
+          "line": 208,
+          "column": 1
+        },
+        {
+          "title": "R5 resizing during a drag does not leave the badge stuck",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2695,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:14:30.032Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-5527ec375465602d0f58",
+          "file": "badge.spec.ts",
+          "line": 233,
+          "column": 1
+        },
+        {
+          "title": "R6 physics torsion and rendered ribbon measure the same twist, even in strongly bent held poses",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [
+                {
+                  "type": "worst-physics-vs-render-twist-rad",
+                  "description": "0.001"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 25014,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:14:32.781Z",
+                  "annotations": [
+                    {
+                      "type": "worst-physics-vs-render-twist-rad",
+                      "description": "0.001"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-1e9c45ac761ddf8b9cae",
+          "file": "badge.spec.ts",
+          "line": 242,
+          "column": 1
+        },
+        {
+          "title": "L1 hidden tab pauses rendering and physics, and resumes",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3089,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:14:57.846Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-ca40b941ea2478963025",
+          "file": "badge.spec.ts",
+          "line": 261,
+          "column": 1
+        },
+        {
+          "title": "L2 offscreen viewport pauses rendering and resumes on return",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3729,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:15:00.973Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-5f43ebac8e6f0c388bef",
+          "file": "badge.spec.ts",
+          "line": 275,
+          "column": 1
+        },
+        {
+          "title": "L3 repeated reset (mount/unmount) neither errors nor leaks listeners or resources",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6655,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:15:04.753Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-eb72e46c0eafd9ce60ef",
+          "file": "badge.spec.ts",
+          "line": 287,
+          "column": 1
+        },
+        {
+          "title": "L4 WebGL unavailable falls back to the static poster",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3186,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:15:11.458Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-a75f4aeb54ab4dda2c7e",
+          "file": "badge.spec.ts",
+          "line": 300,
+          "column": 1
+        },
+        {
+          "title": "L5 WebGL context loss degrades gracefully to the static poster",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2240,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:15:14.686Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "556dc9409904593b1296-eac29bfc07541a169082",
+          "file": "badge.spec.ts",
+          "line": 316,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "capture.spec.ts",
+      "file": "capture.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "capture scenarios",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "measurement harness: set OUT=<folder under evidence/task-002b>",
+                  "location": {
+                    "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\capture.spec.ts",
+                    "line": 17,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 240,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:15:17.012Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "measurement harness: set OUT=<folder under evidence/task-002b>",
+                      "location": {
+                        "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\capture.spec.ts",
+                        "line": 17,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0260cabe6bbf638b217-948c4618eeb832311294",
+          "file": "capture.spec.ts",
+          "line": 16,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "compare-bodies.spec.ts",
+      "file": "compare-bodies.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "bodies=0",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "measurement harness: set BODIES=4,6,8",
+                  "location": {
+                    "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\compare-bodies.spec.ts",
+                    "line": 12,
+                    "column": 10
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 182,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:15:17.292Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "measurement harness: set BODIES=4,6,8",
+                      "location": {
+                        "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\compare-bodies.spec.ts",
+                        "line": 12,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "386c925bb0e9b8281fcc-c55d2a3ba0ad82f71bf3",
+          "file": "compare-bodies.spec.ts",
+          "line": 11,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "compat.spec.ts",
+      "file": "compat.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "C0 compat mode is really inelastic: flag off, nominal geometry, 1/60 step",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6292,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m1.0666666666666667\u001b[39m\n\nExpected precision:    1\nExpected difference: < \u001b[32m0.05\u001b[39m\nReceived difference:   \u001b[31m0.06666666666666665\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m1.0666666666666667\u001b[39m\n\nExpected precision:    1\nExpected difference: < \u001b[32m0.05\u001b[39m\nReceived difference:   \u001b[31m0.06666666666666665\u001b[39m\n    at C:\\Users\\cs_in\\projects\\portfolio\\tests\\compat.spec.ts:23:45",
+                    "location": {
+                      "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\compat.spec.ts",
+                      "column": 45,
+                      "line": 23
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 21 |\u001b[39m   \u001b[36mconst\u001b[39m steps \u001b[33m=\u001b[39m () \u001b[33m=>\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m window\u001b[33m.\u001b[39m__physicsMs\u001b[33m!\u001b[39m\u001b[33m.\u001b[39msteps)\n \u001b[90m 22 |\u001b[39m   \u001b[36mconst\u001b[39m a \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m probe(page)\u001b[33m,\u001b[39m sa \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m steps()\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m frames(page\u001b[33m,\u001b[39m \u001b[35m120\u001b[39m)\u001b[33m;\u001b[39m \u001b[36mconst\u001b[39m b \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m probe(page)\u001b[33m,\u001b[39m sb \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m steps()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m   expect((sb \u001b[33m-\u001b[39m sa) \u001b[33m/\u001b[39m (b\u001b[33m.\u001b[39mframes \u001b[33m-\u001b[39m a\u001b[33m.\u001b[39mframes))\u001b[33m.\u001b[39mtoBeCloseTo(\u001b[35m1\u001b[39m\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m)\n \u001b[90m    |\u001b[39m                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m })\n \u001b[90m 25 |\u001b[39m\n \u001b[90m 26 |\u001b[39m test(\u001b[32m'C1 accepted rest pose is preserved (pin reach 4.267, card y -0.457, quiet)'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\compat.spec.ts",
+                        "column": 45,
+                        "line": 23
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m1.0666666666666667\u001b[39m\n\nExpected precision:    1\nExpected difference: < \u001b[32m0.05\u001b[39m\nReceived difference:   \u001b[31m0.06666666666666665\u001b[39m\n\n  21 |   const steps = () => page.evaluate(() => window.__physicsMs!.steps)\n  22 |   const a = await probe(page), sa = await steps(); await frames(page, 120); const b = await probe(page), sb = await steps()\n> 23 |   expect((sb - sa) / (b.frames - a.frames)).toBeCloseTo(1, 1)\n     |                                             ^\n  24 | })\n  25 |\n  26 | test('C1 accepted rest pose is preserved (pin reach 4.267, card y -0.457, quiet)', async ({ page }) => {\n    at C:\\Users\\cs_in\\projects\\portfolio\\tests\\compat.spec.ts:23:45"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:15:17.538Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\cs_in\\AppData\\Local\\Temp\\claude\\789d0a11c74a67c8\\3095d1ca-5f1d-4d0d-a83c-bed346b06b54\\scratchpad\\pw-out-f\\compat-C0-compat-mode-is-r-34e65--nominal-geometry-1-60-step\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\compat.spec.ts",
+                    "column": 45,
+                    "line": 23
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "6d8778aa2e7a24d8a2df-c8ad66f54fba650791e0",
+          "file": "compat.spec.ts",
+          "line": 15,
+          "column": 1
+        },
+        {
+          "title": "C1 accepted rest pose is preserved (pin reach 4.267, card y -0.457, quiet)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9051,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:15:26.877Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6d8778aa2e7a24d8a2df-d419271c186d331838a2",
+          "file": "compat.spec.ts",
+          "line": 26,
+          "column": 1
+        },
+        {
+          "title": "C2 (TASK 002 test 2-3) a pull never takes the pin beyond the rope length",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4189,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:15:36.483Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6d8778aa2e7a24d8a2df-33183634982a4c0dc05a",
+          "file": "compat.spec.ts",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "C3 (TASK 002 test 5) rope links stay within 1.25 x nominal during repeated interaction",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6744,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:15:40.725Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6d8778aa2e7a24d8a2df-5d6f87e025cde845dca9",
+          "file": "compat.spec.ts",
+          "line": 42,
+          "column": 1
+        },
+        {
+          "title": "C4 (TASK 002 R3) ribbon width is constant to 1e-4 and the strap stays aligned",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8408,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:15:47.519Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6d8778aa2e7a24d8a2df-92a39dda6f8b94be6bca",
+          "file": "compat.spec.ts",
+          "line": 51,
+          "column": 1
+        },
+        {
+          "title": "C5 (TASK 002 R4) large drags reach 97-102 % of the rope length and recover",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 17539,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:15:55.975Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6d8778aa2e7a24d8a2df-ed0a76d9f9a62d642ec7",
+          "file": "compat.spec.ts",
+          "line": 62,
+          "column": 1
+        },
+        {
+          "title": "C6 (TASK 002 R2) twist stays bounded after aggressive sweeps",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 13271,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:16:13.574Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6d8778aa2e7a24d8a2df-e7350be26f7f5081df25",
+          "file": "compat.spec.ts",
+          "line": 76,
+          "column": 1
+        },
+        {
+          "title": "C7 hidden-tab pause still stops frames and physics steps in compat mode",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3138,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:16:26.897Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6d8778aa2e7a24d8a2df-f01d27c1c7a98c7e46fc",
+          "file": "compat.spec.ts",
+          "line": 83,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "elastic-evidence.spec.ts",
+      "file": "elastic-evidence.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "capture",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "opt-in evidence capture",
+                  "location": {
+                    "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\elastic-evidence.spec.ts",
+                    "line": 27,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 437,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:12.326Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "opt-in evidence capture",
+                      "location": {
+                        "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\elastic-evidence.spec.ts",
+                        "line": 27,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "c37c8431a4a5c98949b8-164a684e4cd593229199",
+          "file": "elastic-evidence.spec.ts",
+          "line": 26,
+          "column": 1
+        },
+        {
+          "title": "wide camera (dev ?camz=17): the whole stretched strap in frame",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "opt-in evidence capture",
+                  "location": {
+                    "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\elastic-evidence.spec.ts",
+                    "line": 91,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 265,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:13.292Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "opt-in evidence capture",
+                      "location": {
+                        "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\elastic-evidence.spec.ts",
+                        "line": 91,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "c37c8431a4a5c98949b8-47229e5ef69844618a58",
+          "file": "elastic-evidence.spec.ts",
+          "line": 90,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "elastic.spec.ts",
+      "file": "elastic.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "E1 stable resting equilibrium reproduces the accepted rest pose and the designed tension profile",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7451,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:16:30.132Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-514ff6cd613d77001e62",
+          "file": "elastic.spec.ts",
+          "line": 26,
+          "column": 1
+        },
+        {
+          "title": "E2 a pull extends the strap beyond its nominal length (controlled extension)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4668,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:16:37.629Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-db7399b535f3e04af065",
+          "file": "elastic.spec.ts",
+          "line": 41,
+          "column": 1
+        },
+        {
+          "title": "E3 maximum extension safety limit holds under violent pulling",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4838,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:16:42.342Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-5055dd0094641264df33",
+          "file": "elastic.spec.ts",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "E4 progressive resistance: tension rises monotonically and the pointer mapping gives diminishing returns",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [
+                {
+                  "type": "E4 samples",
+                  "description": "reach 4.617 T 89 | reach 4.864 T 135 | reach 5.145 T 192 | reach 5.323 T 230 | reach 5.362 T 239 | reach 5.414 T 250"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10059,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "E4 4.617/89 4.864/135 5.145/192 5.323/230 5.362/239 5.414/250\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:16:47.229Z",
+                  "annotations": [
+                    {
+                      "type": "E4 samples",
+                      "description": "reach 4.617 T 89 | reach 4.864 T 135 | reach 5.145 T 192 | reach 5.323 T 230 | reach 5.362 T 239 | reach 5.414 T 250"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-8b0c168f80d257790579",
+          "file": "elastic.spec.ts",
+          "line": 64,
+          "column": 1
+        },
+        {
+          "title": "E5 elastic contraction after release",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6451,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:16:57.339Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-cad8edf6e571c72cda33",
+          "file": "elastic.spec.ts",
+          "line": 85,
+          "column": 1
+        },
+        {
+          "title": "E6 controlled overshoot, bounce and settling (no endless or violent oscillation)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 25809,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:17:03.837Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-4f2596845dff2491e3fe",
+          "file": "elastic.spec.ts",
+          "line": 94,
+          "column": 1
+        },
+        {
+          "title": "E7 repeated maximum-extension pulls stay finite, bounded and recover",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 26971,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:17:29.691Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-4bd6a72762b904ed072f",
+          "file": "elastic.spec.ts",
+          "line": 113,
+          "column": 1
+        },
+        {
+          "title": "E8 horizontal elastic dragging",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4311,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:17:56.719Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-1ae328349592d1540e82",
+          "file": "elastic.spec.ts",
+          "line": 131,
+          "column": 1
+        },
+        {
+          "title": "E9 diagonal elastic dragging",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4444,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:18:01.081Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-c3687337795189be2c31",
+          "file": "elastic.spec.ts",
+          "line": 136,
+          "column": 1
+        },
+        {
+          "title": "E10 vertical elastic dragging",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4446,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:18:05.577Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-7aba2492c38abef30acd",
+          "file": "elastic.spec.ts",
+          "line": 141,
+          "column": 1
+        },
+        {
+          "title": "E11 geometry stays valid while stretched: finite, width within design, ends keep full width, aligned to the card",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 21520,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:18:10.060Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-d0083bab628f468a7c0d",
+          "file": "elastic.spec.ts",
+          "line": 147,
+          "column": 1
+        },
+        {
+          "title": "E12 texture coordinates stay continuous and the print stays attached to the material",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 17582,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:18:31.625Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-01ec273c7525bef301e2",
+          "file": "elastic.spec.ts",
+          "line": 159,
+          "column": 1
+        },
+        {
+          "title": "E13 strap end stays aligned to the connector while stretched and during recoil",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8807,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:18:49.251Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-3ecd3d6c2e7b26325263",
+          "file": "elastic.spec.ts",
+          "line": 173,
+          "column": 1
+        },
+        {
+          "title": "E14 repeated sweeps while stretched do not accumulate twist",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 24752,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:18:58.106Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-d2cba52fd13b59842446",
+          "file": "elastic.spec.ts",
+          "line": 181,
+          "column": 1
+        },
+        {
+          "title": "E15 reset while the strap is still stretched and recoiling restores a clean rest state",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 4426,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m4.693810000000001\u001b[39m\nReceived:   \u001b[31m4.668115857416788\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m4.693810000000001\u001b[39m\nReceived:   \u001b[31m4.668115857416788\u001b[39m\n    at C:\\Users\\cs_in\\projects\\portfolio\\tests\\elastic.spec.ts:194:38",
+                    "location": {
+                      "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\elastic.spec.ts",
+                      "column": 38,
+                      "line": 194
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 192 |\u001b[39m   \u001b[36mconst\u001b[39m p0 \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m hold(page\u001b[33m,\u001b[39m \u001b[35m1400\u001b[39m\u001b[33m,\u001b[39m \u001b[35m0\u001b[39m)\n \u001b[90m 193 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m frames(page\u001b[33m,\u001b[39m \u001b[35m3\u001b[39m)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 194 |\u001b[39m   expect(reachOf(\u001b[36mawait\u001b[39m probe(page)))\u001b[33m.\u001b[39mtoBeGreaterThan(p0\u001b[33m.\u001b[39mrestReach \u001b[33m*\u001b[39m \u001b[35m1.1\u001b[39m) \u001b[90m// still clearly stretched when Reset is pressed\u001b[39m\n \u001b[90m     |\u001b[39m                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 195 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Reset badge'\u001b[39m })\u001b[33m.\u001b[39mclick()\n \u001b[90m 196 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForFunction(() \u001b[33m=>\u001b[39m window\u001b[33m.\u001b[39m__badge \u001b[33m&&\u001b[39m window\u001b[33m.\u001b[39m__badge()\u001b[33m.\u001b[39mframes \u001b[33m>\u001b[39m \u001b[35m2\u001b[39m)\n \u001b[90m 197 |\u001b[39m   \u001b[36mawait\u001b[39m frames(page\u001b[33m,\u001b[39m \u001b[35m300\u001b[39m)\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\elastic.spec.ts",
+                        "column": 38,
+                        "line": 194
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m4.693810000000001\u001b[39m\nReceived:   \u001b[31m4.668115857416788\u001b[39m\n\n  192 |   const p0 = await hold(page, 1400, 0)\n  193 |   await page.mouse.up(); await frames(page, 3)\n> 194 |   expect(reachOf(await probe(page))).toBeGreaterThan(p0.restReach * 1.1) // still clearly stretched when Reset is pressed\n      |                                      ^\n  195 |   await page.getByRole('button', { name: 'Reset badge' }).click()\n  196 |   await page.waitForFunction(() => window.__badge && window.__badge().frames > 2)\n  197 |   await frames(page, 300)\n    at C:\\Users\\cs_in\\projects\\portfolio\\tests\\elastic.spec.ts:194:38"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:19:22.911Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\cs_in\\AppData\\Local\\Temp\\claude\\789d0a11c74a67c8\\3095d1ca-5f1d-4d0d-a83c-bed346b06b54\\scratchpad\\pw-out-f\\elastic-E15-reset-while-th-d70ff-restores-a-clean-rest-state\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\elastic.spec.ts",
+                    "column": 38,
+                    "line": 194
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-5a9b3d25b44c844b7ef3",
+          "file": "elastic.spec.ts",
+          "line": 191,
+          "column": 1
+        },
+        {
+          "title": "E16 pointer cancellation while stretched releases cleanly and the strap recoils",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7785,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:19:30.178Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-d7ae2cdf1d62c012ed4c",
+          "file": "elastic.spec.ts",
+          "line": 204,
+          "column": 1
+        },
+        {
+          "title": "E17 finite positions, velocities and forces through a stress sequence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10100,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:19:38.425Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-8257ebc26a548986c7e0",
+          "file": "elastic.spec.ts",
+          "line": 214,
+          "column": 1
+        },
+        {
+          "title": "E18 configuration sanity: stability bound, series stiffness, hard limits",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2040,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:19:48.586Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-b03963773ae95b95e392",
+          "file": "elastic.spec.ts",
+          "line": 226,
+          "column": 1
+        },
+        {
+          "title": "E19 elastic rendering lifecycle: hidden tab pauses frames AND physics steps, then resumes",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3061,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:19:50.674Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-7c9eafdb1af0631fa7a3",
+          "file": "elastic.spec.ts",
+          "line": 239,
+          "column": 1
+        },
+        {
+          "title": "E20 back face remains reachable while elastic (keyboard flip = one half twist)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8846,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:19:53.784Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4987f7ba0c4b6ae7f6d7-1833e63f0fe250e7b5e7",
+          "file": "elastic.spec.ts",
+          "line": 249,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "elasticMath.unit.spec.ts",
+      "file": "elasticMath.unit.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "tension is tension-only: zero for slack or zero extension, positive and monotone when stretched",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1753,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:02.716Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "51b9a3ed1b847f69c39b-adfe25861103bea17edc",
+          "file": "elasticMath.unit.spec.ts",
+          "line": 7,
+          "column": 1
+        },
+        {
+          "title": "progressive resistance: stiffer at larger extension, smoothly, never above the saturation tension",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:04.501Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "51b9a3ed1b847f69c39b-f437cbed68ac8e38b54a",
+          "file": "elasticMath.unit.spec.ts",
+          "line": 15,
+          "column": 1
+        },
+        {
+          "title": "tangent stiffness is bounded as documented (explicit integrator sees k (1 + 2 p x / xref))",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:04.574Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "51b9a3ed1b847f69c39b-3da6237eb85bbdc3d4b6",
+          "file": "elasticMath.unit.spec.ts",
+          "line": 25,
+          "column": 1
+        },
+        {
+          "title": "preload: every segment rests at the requested length under its own static tension",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 22,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:04.604Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "51b9a3ed1b847f69c39b-21bffd863aa133823179",
+          "file": "elasticMath.unit.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "extensionFor inverts tension (including progressive and saturating regimes)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:04.646Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "51b9a3ed1b847f69c39b-6d49b47c34911a75ff3d",
+          "file": "elasticMath.unit.spec.ts",
+          "line": 44,
+          "column": 1
+        },
+        {
+          "title": "series consistency: the same whole-strap stiffness gives the same total extension for 3, 6 and 9 segments",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:04.671Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "51b9a3ed1b847f69c39b-0df3cf73dae4a5d595c6",
+          "file": "elasticMath.unit.spec.ts",
+          "line": 49,
+          "column": 1
+        },
+        {
+          "title": "stability bound scales with node mass and the square of the step",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:04.691Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "51b9a3ed1b847f69c39b-bbe73006311a4266b857",
+          "file": "elasticMath.unit.spec.ts",
+          "line": 58,
+          "column": 1
+        },
+        {
+          "title": "pointer reach mapping: identity to the knee, slope 1 at the knee, saturating, never past the limit, plain clamp when extra = 0",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1774,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:04.710Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "51b9a3ed1b847f69c39b-b357b198b82b119c5cc2",
+          "file": "elasticMath.unit.spec.ts",
+          "line": 66,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "evidence.spec.ts",
+      "file": "evidence.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "wide camera views (dev override ?camz=17, evidence only)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "opt-in evidence capture",
+                  "location": {
+                    "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\evidence.spec.ts",
+                    "line": 109,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 197,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:17.349Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "opt-in evidence capture",
+                      "location": {
+                        "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\evidence.spec.ts",
+                        "line": 109,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "72c23c329750e5cf3a24-1ca9487fe272360a04ef",
+          "file": "evidence.spec.ts",
+          "line": 108,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "interaction evidence + video",
+          "file": "evidence.spec.ts",
+          "line": 34,
+          "column": 6,
+          "specs": [
+            {
+              "title": "capture",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "opt-in evidence capture",
+                      "location": {
+                        "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\evidence.spec.ts",
+                        "line": 37,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 444,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T09:20:16.096Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "opt-in evidence capture",
+                          "location": {
+                            "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\evidence.spec.ts",
+                            "line": 37,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "72c23c329750e5cf3a24-c2811e7c3636db13cba7",
+              "file": "evidence.spec.ts",
+              "line": 36,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "2x close-ups",
+          "file": "evidence.spec.ts",
+          "line": 95,
+          "column": 6,
+          "specs": [
+            {
+              "title": "closeups",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "opt-in evidence capture",
+                      "location": {
+                        "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\evidence.spec.ts",
+                        "line": 98,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 265,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-02T09:20:17.041Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "opt-in evidence capture",
+                          "location": {
+                            "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\evidence.spec.ts",
+                            "line": 98,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "72c23c329750e5cf3a24-707498bb4428f7ac6464",
+              "file": "evidence.spec.ts",
+              "line": 97,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "mobile.spec.ts",
+      "file": "mobile.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "11 mobile touch drag",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12700,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:19.960Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e79c838550b25e92508e-9ec5912105911898ec6f",
+          "file": "mobile.spec.ts",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "11b mobile touch stretches the elastic strap, then it recoils and settles",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14928,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:33.171Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e79c838550b25e92508e-ca2689f1f0255c98c6a8",
+          "file": "mobile.spec.ts",
+          "line": 29,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "perf.spec.ts",
+      "file": "perf.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "performance measurements",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "opt-in measurement",
+                  "location": {
+                    "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\perf.spec.ts",
+                    "line": 15,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 246,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:06.535Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "opt-in measurement",
+                      "location": {
+                        "file": "C:\\Users\\cs_in\\projects\\portfolio\\tests\\perf.spec.ts",
+                        "line": 15,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "73ed389be8d3d6a89cdb-7bf16422b07e5038c090",
+          "file": "perf.spec.ts",
+          "line": 14,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "ribbon.unit.spec.ts",
+      "file": "ribbon.unit.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "all outputs finite, unit length and orthogonal at rest",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 643,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:06.890Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "69d278a3fbf41dfef051-3f7bad825990fadb4cf1",
+          "file": "ribbon.unit.spec.ts",
+          "line": 15,
+          "column": 1
+        },
+        {
+          "title": "no artificial twist at rest: hanging strap with an untwisted card has zero twist and no frame change",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:07.558Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "69d278a3fbf41dfef051-b60a05106ec44252e0d3",
+          "file": "ribbon.unit.spec.ts",
+          "line": 27,
+          "column": 1
+        },
+        {
+          "title": "rotation-minimising frames: a strongly bent, untwisted strap has smooth, bounded frame steps",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:07.581Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "69d278a3fbf41dfef051-5b32ba8c6b29a55c5ce3",
+          "file": "ribbon.unit.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "twist is continuous through rotations and tracks real turns",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 13,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:07.599Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "69d278a3fbf41dfef051-bab22e8044a4a1e46b48",
+          "file": "ribbon.unit.spec.ts",
+          "line": 45,
+          "column": 1
+        },
+        {
+          "title": "a 180 degree card rotation produces ONE half twist, not several turns",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:07.626Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "69d278a3fbf41dfef051-9e87f81041f3702174fb",
+          "file": "ribbon.unit.spec.ts",
+          "line": 55,
+          "column": 1
+        },
+        {
+          "title": "twist is distributed linearly in arc length and the end matches the card",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:07.645Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "69d278a3fbf41dfef051-fdecc8ec87fdfe15f86c",
+          "file": "ribbon.unit.spec.ts",
+          "line": 63,
+          "column": 1
+        },
+        {
+          "title": "arc-length sampling is uniform (no clustering that would pinch twists or stretch the texture)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 141,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:07.664Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "69d278a3fbf41dfef051-2751c6383140cdb04f72",
+          "file": "ribbon.unit.spec.ts",
+          "line": 78,
+          "column": 1
+        },
+        {
+          "title": "degenerate and hairpin inputs never produce NaN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 148,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:07.819Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "69d278a3fbf41dfef051-f45a143f7d43b4a60aed",
+          "file": "ribbon.unit.spec.ts",
+          "line": 88,
+          "column": 1
+        },
+        {
+          "title": "reset clears twist history",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:07.984Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "69d278a3fbf41dfef051-859a1b0577b5d0bd7463",
+          "file": "ribbon.unit.spec.ts",
+          "line": 97,
+          "column": 1
+        },
+        {
+          "title": "no per-update allocation growth",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1464,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T09:20:08.004Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "69d278a3fbf41dfef051-d715f07670d51e9d0169",
+          "file": "ribbon.unit.spec.ts",
+          "line": 104,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T09:12:42.512Z",
+    "duration": 486643.997,
+    "expected": 66,
+    "skipped": 8,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "01-rest-front": {
+    "cardYawDeg": 0,
+    "torsionTwistRad": 0,
+    "ribbonTwistRad": 0,
+    "ribbonMaxLocalTwistRad": 0,
+    "speed": 0.002
+  },
+  "04-diagonal-drag-held": {
+    "cardYawDeg": 135.3,
+    "torsionTwistRad": -2.389,
+    "ribbonTwistRad": -2.389,
+    "ribbonMaxLocalTwistRad": 0.037,
+    "speed": 0
+  },
+  "10-after-release-settled": {
+    "cardYawDeg": -180,
+    "torsionTwistRad": -3.142,
+    "ribbonTwistRad": -3.142,
+    "ribbonMaxLocalTwistRad": 0.049,
+    "speed": 0.033
+  },
+  "05-large-horizontal-drag": {
+    "cardYawDeg": -162,
+    "torsionTwistRad": -9.759,
+    "ribbonTwistRad": -9.759,
+    "ribbonMaxLocalTwistRad": 0.152,
+    "speed": 0
+  },
+  "06-large-diagonal-drag": {
+    "cardYawDeg": 162,
+    "torsionTwistRad": -3.195,
+    "ribbonTwistRad": -3.194,
+    "ribbonMaxLocalTwistRad": 0.05,
+    "speed": 0
+  },
+  "07-rotated-90deg-held": {
+    "cardYawDeg": 89.8,
+    "torsionTwistRad": -1.566,
+    "ribbonTwistRad": -1.566,
+    "ribbonMaxLocalTwistRad": 0.024,
+    "speed": 0
+  },
+  "09-fast-release-swinging": {
+    "cardYawDeg": -176.1,
+    "torsionTwistRad": -3.137,
+    "ribbonTwistRad": -3.121,
+    "ribbonMaxLocalTwistRad": 0.049,
+    "speed": 8.505
+  },
+  "08-back-face": {
+    "cardYawDeg": 180,
+    "torsionTwistRad": 3.142,
+    "ribbonTwistRad": 3.142,
+    "ribbonMaxLocalTwistRad": 0.049,
+    "speed": 0.001
+  },
+  "09b-controlled-twist-held": {
+    "cardYawDeg": 143.9,
+    "torsionTwistRad": -2.49,
+    "ribbonTwistRad": -2.49,
+    "ribbonMaxLocalTwistRad": 0.039,
+    "speed": 0
+  }
+}

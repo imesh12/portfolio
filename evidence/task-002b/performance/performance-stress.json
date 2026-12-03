@@ -1,0 +1,50 @@
+{
+  "renderer": "ANGLE (AMD, AMD Radeon(TM) Vega 8 Graphics (0x000015DD) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+  "viewport": "1440x960 CSS px, DPR 1",
+  "restFrameTimes": {
+    "n": 301,
+    "meanMs": 16.63,
+    "p50Ms": 16.7,
+    "p95Ms": 17,
+    "p99Ms": 17.1,
+    "maxMs": 17.4
+  },
+  "draggingFrameTimes": {
+    "n": 1210,
+    "meanMs": 16.6,
+    "p50Ms": 16.7,
+    "p95Ms": 17,
+    "p99Ms": 17.2,
+    "maxMs": 17.6
+  },
+  "heapBeforeBytes": 45076311,
+  "heapAfterSustainedBytes": 43871518,
+  "heapGrowthBytes": -1204793,
+  "heapGrowthNote": "JS heap after forced GC, before vs after ~20 s of continuous dragging (Chrome performance.memory; coarse, quantised)",
+  "rendererInfo": {
+    "calls": 6,
+    "triangles": 2262,
+    "geometries": 24,
+    "textures": 9,
+    "frame": 3238
+  },
+  "ribbon": {
+    "vertices": 260,
+    "samples": 64,
+    "lastUpdateMs": 0.3999999985098839
+  },
+  "physicsStepMs": {
+    "mean": 0.09966070226239408,
+    "max": 14.199999999254942,
+    "steps": 12963
+  },
+  "elasticSolver": {
+    "stepMsMean": 0.03596957446774171,
+    "maxTension": 306.3163141442774,
+    "maxPinReach": 5.533090005539255,
+    "finite": true
+  },
+  "motionAmplitude": 2.5,
+  "note": "frame times are requestAnimationFrame deltas in headless Edge (compositor-paced, 60 Hz cap); they show whether 60 fps is sustained, not available headroom"
+}
